@@ -30,6 +30,8 @@ My version of Tetris is not an exact replica of the game, nor are any of my tuto
 
 ### How can I implement hold and swap?
 
+Source code: https://github.com/zigurous/unity-tetris-tutorial/blob/hold-swap/Assets/Scripts/Board.cs#L4-L115
+
 First, we need to add a few new properties to our `Board.cs` script to keep track of the next piece and saved piece as well as the positions on the board where these pieces will be drawn.
 
 ```csharp
