@@ -35,7 +35,7 @@ My version of Tetris is not an exact replica of the game, nor are any of my tuto
 
 ---
 
-### How can I implement hold and swap?
+### How can I implement hold/swap/preview?
 
 Source code: https://github.com/zigurous/unity-tetris-tutorial/blob/hold-swap/Assets/Scripts/Board.cs#L4-L115
 
