@@ -9,7 +9,7 @@
 - [Is the source project free to use?](#is-the-source-project-free-to-use)
 - [Why use a tilemap?](#why-use-a-tilemap)
 - [Which rotation system does the tutorial use?](#which-rotation-system-does-the-tutorial-use)
-- [How can I implement hold/swap/preview?](#how-can-i-implement-hold-swap-preview)
+- [How can I implement hold/swap/preview?](#how-can-i-implement-holdswappreview)
 
 ---
 
